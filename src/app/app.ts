@@ -11,7 +11,7 @@ import { RouterOutlet } from '@angular/router';
 export class App {
    data="TCS is a software company . This TCS has done multiple international ght projects and this TCS is having good working environment"
   highlightedData=this.data
-  count=0
+  // count=0
   searchWord(word:string)
     {
       if (word=='')
