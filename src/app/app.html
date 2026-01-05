@@ -1,0 +1,23 @@
+<p [innerHTML]="highlightedData"></p>
+enter a word to search <input type="text" placeholder="enter a word to search" #searchinput>
+<button (click)="searchWord(searchinput.value)">search</button>
+<!-- <p *ngIf="count>0">The number of occurances:{{count}}</p>
+<p *ngIf="count==0">No matched found!</p> -->
+<!-- @if(count>0)
+{
+    <p> the number of occurences:{{count}}</p>
+}
+@if(count==0)
+{
+    <p>no matching fountd</p>
+} -->
+    <p>
+        @if(count>0)
+        {
+            the number is occurences:{{count}}
+        }
+        @else
+        {
+            no matched found
+        }
+    </p>
